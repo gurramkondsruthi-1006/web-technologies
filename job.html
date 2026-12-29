@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+        }
+        .form-box {
+            width: 400px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+        }
+        h2 {
+            text-align: center;
+            color: blue;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: green;
+            color: white;
+            border: none;
+              }
+    </style>
+</head>
+<body>
+<div class="form-box">
+    <h2>Job Application Form</h2>
+    <form>
+        First Name:
+        <input type="text" placeholder="Enter First Name" required>
+        Last Name:
+        <input type="text" placeholder="Enter Last Name" required>
+        Email:
+        <input type="email" placeholder="Enter Email" required>
+        Mobile Number:
+        <input type="tel" placeholder="Enter Mobile Number" required>
+        Date of Birth:
+        <input type="date" required>
+        Gender:
+        <select>
+            <option>Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+        Qualification:
+        <select>
+            <option>Select Qualification</option>
+            <option>B.Tech</option>
+            <option>B.Sc</option>
+            <option>B.Com</option>
+            <option>M.Tech</option>
+            <option>MBA</option>
+        </select>
+        Job Position:
+        <select>
+            <option>Select Job Position</option>
+            <option>Software Developer</option>
+            <option>Web Developer</option>
+            <option>Java Developer</option>
+            <option>Python Developer</option>
+        </select>
+        Experience:
+        <input type="text" placeholder="Enter Experience">
+        Address:
+        <textarea placeholder="Enter Address"></textarea>
+        Upload Resume:
+        <input type="file">
+        <button type="submit">Submit Application</button>
+    </form>
+</div>
+</body>
+</html>
